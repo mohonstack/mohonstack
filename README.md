@@ -1,63 +1,80 @@
-# Hi 👋, I'm Md.Mohon 
-### 🔭 Focused on becoming a **Full-Stack Developer** by building scalable web applications and continuously advancing my skills in modern web technologies.
+# 👋 Hey, I'm Md. Mohon
 
+\<h3 align="center">
+&#x20; Full-Stack Developer | JavaScript Enthusiast | Lifelong Learner
+\</h3>
 
----
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=42D9F5&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Experiences;Learning+%26+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=42D9F5\&center=true\&vCenter=true\&width=600\&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Experiences;Learning+%26+Growing+Every+Day)" alt="Typing SVG" />
+\</p>
 
-## 👨💻 About Me  
-I'm a passionate **Full-Stack Web Developer from Bangladesh** who enjoys building modern, responsive, and user-friendly web applications. I love working with **JavaScript, React, Next.js, Node.js, Tailwind CSS**, and exploring new technologies to improve my development skills.
-
-Currently, I'm focused on strengthening my **full-stack development** skills, building real-world projects, and continuously learning better ways to write clean, scalable, and high-performance applications.
-
-I'm always excited to connect with fellow developers, collaborate on interesting projects, and talk about **web development, JavaScript, open source, and cool tech ideas**. 🚀
-
----
-
-## 🛠️ Tech Stack  
-
-### **Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss)
-
-### **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-
-### **Tools & Others**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+\<p align="center">
+&#x20; \<a href="[https://portfolio-4ca3.vercel.app/](https://portfolio-4ca3.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-42D9F5?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Explore_My_Portfolio-42D9F5?style=for-the-badge\&logo=vercel\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:mohammadmohon417\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Contact_Me-161B22?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contact_Me-161B22?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🌐 Connect With Me
+## 🚀 About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-mohonofficial/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Moh0_n)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-4ca3.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadmohon417@gmail.com)
+I'm **Md. Mohon**, a passionate Full-Stack Web Developer from Bangladesh 🇧🇩.
 
----
+I enjoy transforming ideas into functional, responsive, and user-friendly web applications. My primary focus is the JavaScript ecosystem, where I continuously explore modern technologies and build real-world projects.
 
+- 💻 Focused on **Full-Stack Web Development**
+- ⚡ Working with **React, Next.js, Node.js & Express.js**
+- 🎨 Interested in clean UI, responsive design & great UX
+- 🌱 Continuously learning and improving my development skills
+- 🎯 Goal: Become a professional Full-Stack Developer
+- 🤝 Open to collaboration, learning and interesting projects
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohonstack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohonstack&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-</div>
+> "Great software is built one thoughtful line of code at a time."
 
 ---
 
-<div align="center">
+## 💻 Technologies & Tools
 
-[![GitHub](https://img.shields.io/badge/GitHub-mohonstack-181717?style=for-the-badge&logo=github)](https://github.com/mohonstack)
+### 🎨 Frontend Development
 
-</div>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind)" /> \</p>
+
+### ⚙️ Backend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" /> \</p>
+
+### 🛠️ Development Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm](https://skillicons.dev/icons?i=git,github,vscode,postman,npm)" /> \</p>
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/md-mohonofficial/](https://www.linkedin.com/in/md-mohonofficial/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://x.com/Moh0_n](https://x.com/Moh0_n)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />   \</a>   \<a href="[https://portfolio-4ca3.vercel.app/](https://portfolio-4ca3.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-42D9F5?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-42D9F5?style=for-the-badge\&logo=vercel\&logoColor=black)" />   \</a>   \<a href="mailto\:mohammadmohon417\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mohonstack&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=mohonstack\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohonstack&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohonstack\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="85%" src="[https://github-readme-streak-stats.herokuapp.com/?user=mohonstack&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mohonstack\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🐍 Contribution Journey
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/mohonstack/mohonstack/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mohonstack/mohonstack/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+\</p>
+
+---
+
+\<p align="center">   \<b>Thanks for visiting my profile! 💙\</b>   \<br/>   \<i>Keep Building. Keep Learning. Keep Growing.\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=mohonstack&label=Profile%20Views&color=42D9F5&style=flat](https://komarev.com/ghpvc/?username=mohonstack\&label=Profile%20Views\&color=42D9F5\&style=flat)" /> \</p>
+
