@@ -34,12 +34,12 @@ I'm always excited to connect with fellow developers, collaborate on interesting
 
 ---
 
-## 🌐 Connect With Me  
+## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-mohonofficial/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter)](https://x.com/Moh0_n)
-[![Portfolio](https://portfolio-4ca3.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:mohammadmohon417@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-mohonofficial/)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Moh0_n)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-4ca3.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadmohon417@gmail.com)
 
 ---
 
@@ -52,9 +52,3 @@ I'm always excited to connect with fellow developers, collaborate on interesting
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadmohon417-hue&layout=compact&hide_border=true" alt="Most Used Languages" />
 
 </div>
-
-
-
----
-
-![Profile views](https://github.com/mohonstack)
